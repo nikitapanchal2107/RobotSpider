@@ -361,3 +361,20 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+*.user
+*.suo
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
+
+# Rider / VS Code
+.idea/
+.vscode/
