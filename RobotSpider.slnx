@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="RobotSpider.Application/RobotSpider.Application.csproj" />
+  <Project Path="RobotSpider.Domain/RobotSpider.Domain.csproj" />
+  <Project Path="RobotSpider.Infrastructure/RobotSpider.Infrastructure.csproj" />
+  <Project Path="RobotSpider.Test/RobotSpider.Test.csproj" />
+  <Project Path="RobotSpider/RobotSpider.csproj" />
+</Solution>
